@@ -1,24 +1,53 @@
 text,label
-What does a variable do in Python?,concept_explanation
-Explain what a variable is.,concept_explanation
-How does a for loop work?,concept_explanation
-What is a while loop?,concept_explanation
-Explain indentation in Python.,concept_explanation
+"What does a variable do in Python?","concept_explanation"
+"Explain what a variable is.","concept_explanation"
+"How does a for loop work?","concept_explanation"
+"What is the difference between a list and a tuple?","concept_explanation"
+"Explain what an if statement does.","concept_explanation"
+"How do functions work in Python?","concept_explanation"
+"What does return mean in a function?","concept_explanation"
+"What is a while loop?","concept_explanation"
+"Explain indentation in Python.","concept_explanation"
+"What does print do?","concept_explanation"
+"How does input work in Python?","concept_explanation"
+"What is a parameter in a function?","concept_explanation"
 
-Why does this code give a syntax error?,debugging_help
-I get an indentation error. What did I do wrong?,debugging_help
-My code says NameError. Can you help?,debugging_help
-Why doesn't this loop stop?,debugging_help
-This program crashes when I run it.,debugging_help
+"Why does this code give a syntax error?","debugging_help"
+"I get an indentation error. What did I do wrong?","debugging_help"
+"My code says NameError. Can you help?","debugging_help"
+"Why doesn't this loop stop?","debugging_help"
+"This program crashes when I run it.","debugging_help"
+"I got IndexError in my list code.","debugging_help"
+"There is a bug in my function.","debugging_help"
+"Why is this code not working?","debugging_help"
+"I get TypeError when I add these values.","debugging_help"
+"My if statement is wrong somehow.","debugging_help"
+"This line throws an exception.","debugging_help"
+"Why won't my code print the right thing?","debugging_help"
 
-Can you give me a hint?,hint_request
-Don't solve it, just give me a clue.,hint_request
-Help me get started.,hint_request
+"Can you give me a hint?","hint_request"
+"Don't solve it, just give me a clue.","hint_request"
+"Help me get started on this problem.","hint_request"
+"I only want a hint for this loop question.","hint_request"
+"Guide me without giving the full answer.","hint_request"
+"Nudge me in the right direction.","hint_request"
+"Can I have a small hint for my function?","hint_request"
+"Give me a hint, not the full solution.","hint_request"
 
-Is this answer correct?,answer_check
-Can you check my code?,answer_check
-Did I solve this right?,answer_check
+"Is this answer correct?","answer_check"
+"Can you check my code?","answer_check"
+"Did I solve this right?","answer_check"
+"Is my function correct?","answer_check"
+"Please verify my answer.","answer_check"
+"Can you tell me if this output is right?","answer_check"
+"Check whether this loop is correct.","answer_check"
+"Did I write this the correct way?","answer_check"
 
-Give me another practice question.,practice_request
-Quiz me on loops.,practice_request
-Create a simple Python exercise.,practice_request
+"Give me another practice question.","practice_request"
+"Quiz me on loops.","practice_request"
+"Make a beginner problem about if statements.","practice_request"
+"Can I have another function practice problem?","practice_request"
+"Create a simple Python exercise.","practice_request"
+"Ask me a question about variables.","practice_request"
+"Give me a practice problem on lists.","practice_request"
+"I want one more beginner Python question.","practice_request"
