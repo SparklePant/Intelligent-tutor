@@ -1,0 +1,24 @@
+text,label
+What does a variable do in Python?,concept_explanation
+Explain what a variable is.,concept_explanation
+How does a for loop work?,concept_explanation
+What is a while loop?,concept_explanation
+Explain indentation in Python.,concept_explanation
+
+Why does this code give a syntax error?,debugging_help
+I get an indentation error. What did I do wrong?,debugging_help
+My code says NameError. Can you help?,debugging_help
+Why doesn't this loop stop?,debugging_help
+This program crashes when I run it.,debugging_help
+
+Can you give me a hint?,hint_request
+Don't solve it, just give me a clue.,hint_request
+Help me get started.,hint_request
+
+Is this answer correct?,answer_check
+Can you check my code?,answer_check
+Did I solve this right?,answer_check
+
+Give me another practice question.,practice_request
+Quiz me on loops.,practice_request
+Create a simple Python exercise.,practice_request
