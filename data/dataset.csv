@@ -24,6 +24,8 @@ text,label
 "My if statement is wrong somehow.","debugging_help"
 "This line throws an exception.","debugging_help"
 "Why won't my code print the right thing?","debugging_help"
+"My loop runs forever","debugging_help"
+"Why is my program stuck?","debugging_help"
 
 "Can you give me a hint?","hint_request"
 "Don't solve it, just give me a clue.","hint_request"
@@ -33,6 +35,8 @@ text,label
 "Nudge me in the right direction.","hint_request"
 "Can I have a small hint for my function?","hint_request"
 "Give me a hint, not the full solution.","hint_request"
+"Can you give me a small hint?","hint_request"
+"Don't tell me the answer, just guide me","hint_request"
 
 "Is this answer correct?","answer_check"
 "Can you check my code?","answer_check"
@@ -42,6 +46,8 @@ text,label
 "Can you tell me if this output is right?","answer_check"
 "Check whether this loop is correct.","answer_check"
 "Did I write this the correct way?","answer_check"
+"Is my solution right?","answer_check"
+"Does this look correct?","answer_check"
 
 "Give me another practice question.","practice_request"
 "Quiz me on loops.","practice_request"
